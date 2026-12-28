@@ -220,7 +220,7 @@ document.addEventListener('keydown', function(event) {
 
 // Projects Carousel
 let currentSlide = 0;
-const totalSlides = 3;
+const totalSlides = document.querySelectorAll('.project-carousel-card').length;
 
 function updateCarousel() {
     const cards = document.querySelectorAll('.project-carousel-card');
